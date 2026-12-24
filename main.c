@@ -6,7 +6,7 @@ int main()
    
        for ( int i = 0; i <=5 ; i++)
        {
-           printf("davamizlik sayinizi girin: ");
+           printf("devamizlik sayinizi girin: ");
            scanf("%d",&devamizlik);
             if(devamizlik>=5)
             {
